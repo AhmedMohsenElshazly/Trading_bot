@@ -1,0 +1,8 @@
+transformers
+alpaca-trade-api
+torch
+lumibot
+pandas
+numpy
+matplotlib
+jupyter
